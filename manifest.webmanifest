@@ -1,0 +1,56 @@
+{
+  "id": "./",
+  "name": "بافاريا للتصدير الزراعي | BAVARIA M.K",
+  "short_name": "BAVARIA M.K",
+  "description": "توريد وتصدير كافة الفواكه والخضروات المصرية الطازجة والمجمدة (IQF) | Fresh & IQF Frozen Egyptian Produce Exports",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F3D2E",
+  "theme_color": "#0F3D2E",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["business", "food", "shopping"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "جميع المحاصيل | All Crops",
+      "short_name": "المحاصيل",
+      "url": "./index.html#products",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "اطلب عرض سعر | Request Quote",
+      "short_name": "عرض سعر",
+      "url": "./index.html#rfq",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
+

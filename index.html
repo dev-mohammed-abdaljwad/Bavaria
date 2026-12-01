@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>بافاريا للتصدير الزراعي | BAVARIA M.K - Fresh & Frozen Exports</title>
+    <meta name="description" content="بافاريا للتصدير الزراعي (BAVARIA M.K) — توريد وتصدير كافة الفواكه والخضروات المصرية الطازجة والمجمدة (IQF) إلى أوروبا والدول العربية والسوق المصري.">
+    <!-- PWA Manifest & Theme -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0F3D2E">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="BAVARIA M.K">
+    <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Cairo for Arabic & Plus Jakarta Sans / Inter for English -->
@@ -160,8 +171,13 @@
                     <a href="#quality" class="hover:text-leaf transition" data-i18n="navQuality">الجودة والفحص</a>
                 </nav>
 
-                <!-- Actions: Language Switcher & Quote CTA -->
+                <!-- Actions: Install PWA, Language Switcher & Quote CTA -->
                 <div class="flex items-center gap-2.5 sm:gap-3">
+                    <button id="pwaInstallBtn" onclick="installPwaApp()" class="hidden px-3.5 py-2 rounded-xl border border-limeFresh bg-mint hover:bg-limeFresh text-forest hover:text-white font-bold text-xs sm:text-sm items-center gap-2 transition">
+                        <i class="fa-solid fa-download"></i>
+                        <span data-i18n="installApp">تثبيت التطبيق</span>
+                    </button>
+
                     <button id="langToggle" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-xl border border-gray-200 hover:border-forest text-forest font-bold text-xs sm:text-sm flex items-center gap-2 transition bg-gray-50 hover:bg-mint">
                         <i class="fa-solid fa-globe text-leaf"></i>
                         <span id="langLabel">English</span>
@@ -186,6 +202,10 @@
             <a href="#products" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navProducts">جميع المحاصيل</a>
             <a href="#calendar" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navCalendar">مواسم التصدير</a>
             <a href="#quality" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navQuality">الجودة والفحص</a>
+            <button id="pwaInstallBtnMobile" onclick="installPwaApp(); toggleMobileMenu();" class="hidden w-full items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold bg-mint text-forest border border-limeFresh">
+                <i class="fa-solid fa-download"></i>
+                <span data-i18n="installApp">تثبيت التطبيق</span>
+            </button>
             <div class="pt-2 grid grid-cols-2 gap-2">
                 <a href="#rfq" onclick="toggleMobileMenu()" class="text-center bg-forest text-white font-bold py-3 rounded-xl shadow text-sm" data-i18n="navRfq">اطلب عرض سعر</a>
                 <a href="https://wa.me/201020852540" target="_blank" class="text-center bg-[#25D366] text-white font-bold py-3 rounded-xl shadow text-sm flex items-center justify-center gap-1.5">
@@ -733,6 +753,7 @@
                 navCalendar: "مواسم التصدير",
                 navQuality: "الجودة والفحص",
                 navRfq: "اطلب عرض سعر",
+                installApp: "تثبيت التطبيق",
                 heroBadge: "بافاريا للتصدير الزراعي M.K — من مزارع مصر إلى العالم",
                 heroTitle: "توريد وتصدير كافة الفواكه والخضروات المصرية الطازجة والمجمدة (IQF)",
                 heroDesc: "نربط أجود المحاصيل الزراعية المصرية مباشرة بالأسواق الأوروبية، الدول العربية والخليجية، وكبرى السلاسل التجارية والفنادق في السوق المحلي المصري — بأعلى معايير الفرز والتعبئة وسلامة الغذاء.",
@@ -832,6 +853,7 @@
                 navCalendar: "Export Calendar",
                 navQuality: "Quality & Inspection",
                 navRfq: "Request a Quote",
+                installApp: "Install App",
                 heroBadge: "Bavaria Agro Exports M.K — From Egyptian Farms to the World",
                 heroTitle: "Exporting & Supplying All Fresh and IQF Frozen Egyptian Fruits & Vegetables",
                 heroDesc: "We connect Egypt's finest agricultural harvests directly with European importers, Arab & GCC markets, and leading Egyptian retail chains and hotels—ensuring top grading, custom packaging, and strict food safety.",
@@ -1362,6 +1384,48 @@
             renderProducts();
             renderCalendar();
         });
+
+        // ==================== PWA SERVICE WORKER & INSTALL PROMPT ====================
+        let deferredInstallPrompt = null;
+
+        function setInstallButtonsVisible(visible) {
+            const desktopBtn = document.getElementById('pwaInstallBtn');
+            const mobileBtn = document.getElementById('pwaInstallBtnMobile');
+            if (desktopBtn) {
+                desktopBtn.classList.toggle('sm:inline-flex', visible);
+            }
+            if (mobileBtn) {
+                mobileBtn.classList.toggle('hidden', !visible);
+                mobileBtn.classList.toggle('flex', visible);
+            }
+        }
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredInstallPrompt = e;
+            setInstallButtonsVisible(true);
+        });
+
+        async function installPwaApp() {
+            if (!deferredInstallPrompt) return;
+            deferredInstallPrompt.prompt();
+            await deferredInstallPrompt.userChoice;
+            deferredInstallPrompt = null;
+            setInstallButtonsVisible(false);
+        }
+
+        window.addEventListener('appinstalled', () => {
+            deferredInstallPrompt = null;
+            setInstallButtonsVisible(false);
+        });
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').catch((err) => {
+                    console.warn('Service Worker registration failed:', err);
+                });
+            });
+        }
     </script>
 
     <div class="text-center my-6">
