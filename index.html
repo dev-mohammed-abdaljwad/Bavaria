@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بافاريا للتصدير الزراعي | BAVARIA M.K - Fresh & Frozen Exports</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo for Arabic & Plus Jakarta Sans / Inter for English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#0F3D2E',
+                        leaf: '#1E6B4B',
+                        limeFresh: '#65B741',
+                        iceBlue: '#0EA5E9',
+                        mint: '#E6F4EA',
+                        citrus: '#F59E0B',
+                        citrusHover: '#D97706',
+                        sand: '#F8FAFC'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        jakarta: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-pattern {
+            background: linear-gradient(135deg, #09261D 0%, #0F3D2E 55%, #164E3B 100%);
+            position: relative;
+        }
+        .hero-pattern::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(101, 183, 65, 0.14) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+            pointer-events: none;
+        }
+        .table-scroll::-webkit-scrollbar {
+            height: 8px;
+        }
+        .table-scroll::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 8px;
+        }
+        .table-scroll::-webkit-scrollbar-thumb {
+            background: #1E6B4B;
+            border-radius: 8px;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            70% { transform: scale(1.25); opacity: 0; }
+            100% { transform: scale(1.25); opacity: 0; }
+        }
+        .whatsapp-pulse::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 9999px;
+            background-color: #25D366;
+            z-index: -1;
+            animation: pulse-ring 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-sand text-gray-800 antialiased selection:bg-limeFresh selection:text-white">
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/201020852540?text=Hello%20Bavaria%20M.K%20Export%20Team%2C%20I%20would%20like%20to%20inquire%20about%20your%20agricultural%20products." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp"
+       class="whatsapp-pulse fixed bottom-6 left-6 rtl:left-6 ltr:right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-2xl transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- ==================== 1. TOP BAR & NAVBAR ==================== -->
+    <div class="bg-forest text-white/90 text-xs py-2 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/201020852540" target="_blank" class="hover:text-limeFresh transition flex items-center gap-1.5 font-semibold" dir="ltr">
+                    <i class="fa-brands fa-whatsapp text-limeFresh text-sm"></i>
+                    <span>+20 102 085 2540</span>
+                </a>
+                <span class="text-white/30 hidden sm:inline">|</span>
+                <a href="mailto:mostafaabdaljwad3@gmail.com" class="hover:text-sky-300 transition hidden sm:flex items-center gap-1.5 font-medium">
+                    <i class="fa-regular fa-envelope text-sky-400"></i>
+                    <span>mostafaabdaljwad3@gmail.com</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-2 text-mint font-semibold">
+                <i class="fa-solid fa-location-dot text-limeFresh"></i>
+                <span data-i18n="topLocation">مصر — تصدير عالمي وتوريد محلي</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Custom Bavaria M.K SVG Brand Logo (Design #10 Inspired) -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gray-900 p-1 flex items-center justify-center shadow-md group-hover:scale-105 transition shrink-0">
+                        <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Top Green Globe Arcs -->
+                            <path d="M22 58 A38 38 0 0 1 98 58" fill="none" stroke="#65B741" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M36 58 A24 38 0 0 1 84 58" fill="none" stroke="#65B741" stroke-width="3"/>
+                            <line x1="60" y1="20" x2="60" y2="42" stroke="#65B741" stroke-width="3.5"/>
+                            <line x1="25" y1="42" x2="95" y2="42" stroke="#65B741" stroke-width="3"/>
+                            <!-- Bottom Sky Blue Globe Arcs -->
+                            <path d="M26 70 A38 38 0 0 0 94 70" fill="none" stroke="#0EA5E9" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M40 72 A24 36 0 0 0 80 72" fill="none" stroke="#0EA5E9" stroke-width="3"/>
+                            <line x1="60" y1="78" x2="60" y2="98" stroke="#0EA5E9" stroke-width="3.5"/>
+                            <!-- Fresh Green Leaf Sprout Left -->
+                            <path d="M43 60 C38 45, 42 30, 54 25 C55 38, 50 50, 43 60 Z" fill="#65B741"/>
+                            <path d="M41 60 C31 53, 25 44, 27 35 C35 38, 40 48, 41 60 Z" fill="#84CC16"/>
+                            <!-- Bold M.K Monogram -->
+                            <text x="64" y="64" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5">M.K</text>
+                            <!-- Swooshing Delivery/Reefer Truck -->
+                            <path d="M18 64 Q52 78 86 63" fill="none" stroke="#65B741" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M22 70 Q54 83 84 69" fill="none" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+                            <rect x="83" y="53" width="16" height="11" rx="2" fill="#65B741"/>
+                            <path d="M100 56 L107 56 L110 61 L110 64 L100 64 Z" fill="#0EA5E9"/>
+                            <circle cx="88" cy="65" r="3" fill="#FFFFFF" stroke="#0F3D2E" stroke-width="1.5"/>
+                            <circle cx="105" cy="65" r="3" fill="#FFFFFF" stroke="#0F3D2E" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-black text-xl sm:text-2xl text-forest tracking-tight leading-none font-jakarta">BAVARIA</span>
+                            <span class="text-[11px] font-extrabold bg-limeFresh/20 text-forest px-1.5 py-0.5 rounded font-jakarta">M.K</span>
+                        </div>
+                        <span class="block text-[11px] sm:text-xs font-bold text-leaf mt-0.5" data-i18n="brandSub">بافاريا للتصدير الزراعي | FRESH & FROZEN</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 font-bold text-sm text-gray-700">
+                    <a href="#markets" class="hover:text-leaf transition" data-i18n="navMarkets">أسواقنا</a>
+                    <a href="#products" class="hover:text-leaf transition" data-i18n="navProducts">جميع المحاصيل</a>
+                    <a href="#calendar" class="hover:text-leaf transition" data-i18n="navCalendar">مواسم التصدير</a>
+                    <a href="#quality" class="hover:text-leaf transition" data-i18n="navQuality">الجودة والفحص</a>
+                </nav>
+
+                <!-- Actions: Language Switcher & Quote CTA -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <button id="langToggle" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-xl border border-gray-200 hover:border-forest text-forest font-bold text-xs sm:text-sm flex items-center gap-2 transition bg-gray-50 hover:bg-mint">
+                        <i class="fa-solid fa-globe text-leaf"></i>
+                        <span id="langLabel">English</span>
+                    </button>
+
+                    <a href="#rfq" class="hidden sm:inline-flex items-center gap-2 bg-limeFresh hover:bg-leaf text-white font-extrabold text-sm px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition">
+                        <span data-i18n="navRfq">اطلب عرض سعر</span>
+                        <i class="fa-solid fa-paper-plane text-xs"></i>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-forest hover:bg-gray-100">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+            <a href="#markets" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navMarkets">أسواقنا</a>
+            <a href="#products" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navProducts">جميع المحاصيل</a>
+            <a href="#calendar" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navCalendar">مواسم التصدير</a>
+            <a href="#quality" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-bold text-gray-700 hover:bg-mint hover:text-forest" data-i18n="navQuality">الجودة والفحص</a>
+            <div class="pt-2 grid grid-cols-2 gap-2">
+                <a href="#rfq" onclick="toggleMobileMenu()" class="text-center bg-forest text-white font-bold py-3 rounded-xl shadow text-sm" data-i18n="navRfq">اطلب عرض سعر</a>
+                <a href="https://wa.me/201020852540" target="_blank" class="text-center bg-[#25D366] text-white font-bold py-3 rounded-xl shadow text-sm flex items-center justify-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="hero-pattern text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-22 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left/Right Text Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold text-mint">
+                        <span class="w-2.5 h-2.5 rounded-full bg-limeFresh animate-ping"></span>
+                        <span data-i18n="heroBadge">بافاريا للتصدير الزراعي M.K — من مزارع مصر إلى العالم</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight" data-i18n="heroTitle">
+                        توريد وتصدير كافة الفواكه والخضروات المصرية الطازجة والمجمدة (IQF)
+                    </h1>
+
+                    <p class="text-gray-200 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="heroDesc">
+                        نربط أجود المحاصيل الزراعية المصرية مباشرة بالأسواق الأوروبية، الدول العربية والخليجية، وكبرى السلاسل التجارية والفنادق في السوق المحلي المصري — بأعلى معايير الفرز والتعبئة وسلامة الغذاء.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3.5 pt-2">
+                        <a href="#rfq" class="bg-limeFresh hover:bg-lime-500 text-forest font-black px-7 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2.5">
+                            <span data-i18n="heroBtnQuote">اطلب عرض أسعار الآن</span>
+                            <i class="fa-solid fa-arrow-left rtl:rotate-0 ltr:rotate-180"></i>
+                        </a>
+                        <a href="https://wa.me/201020852540?text=مرحباً%20شركة%20بافاريا%20M.K،%20أرغب%20في%20الاستفسار%20عن%20المنتجات%20والأسعار." target="_blank" class="bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span data-i18n="heroBtnWa">تواصل واتساب مباشر</span>
+                        </a>
+                        <a href="#products" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-6 py-3.5 rounded-xl transition flex items-center gap-2">
+                            <i class="fa-solid fa-basket-shopping text-sky-400"></i>
+                            <span data-i18n="heroBtnProducts">تصفح المحاصيل</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Brand & Visual Showcase -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 shadow-2xl space-y-5">
+                        <div class="relative rounded-2xl overflow-hidden h-56 sm:h-64 bg-forest">
+                            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=80" 
+                                 onerror="this.src='https://placehold.co/800x500/0F3D2E/FFFFFF?text=BAVARIA+M.K+AGRO+EXPORTS'"
+                                 alt="Bavaria Fresh & Frozen Produce" 
+                                 class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-forest/95 via-forest/20 to-transparent flex items-end p-5">
+                                <div class="w-full flex items-center justify-between gap-2 text-white">
+                                    <div>
+                                        <span class="bg-limeFresh text-forest px-2.5 py-1 rounded-md text-xs font-black">FRESH & IQF FROZEN</span>
+                                        <p class="text-xs font-bold text-mint mt-1.5" data-i18n="heroImgCaption">توريد مباشر من المزارع ومحطات التجهيز المعتمدة</p>
+                                    </div>
+                                    <span class="bg-sky-500/90 text-white px-2.5 py-1 rounded-lg text-xs font-bold">EU • ARAB • EG</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Core Pillars -->
+                        <div class="grid grid-cols-3 gap-3 text-center">
+                            <div class="bg-forest/90 border border-white/10 rounded-2xl p-3.5">
+                                <i class="fa-solid fa-leaf text-limeFresh text-xl mb-1"></i>
+                                <div class="text-xs sm:text-sm font-extrabold text-white" data-i18n="statFresh">طازج (Fresh)</div>
+                                <div class="text-[11px] text-gray-300 mt-0.5" data-i18n="statFreshSub">فواكه وخضروات</div>
+                            </div>
+                            <div class="bg-forest/90 border border-white/10 rounded-2xl p-3.5">
+                                <i class="fa-regular fa-snowflake text-sky-400 text-xl mb-1"></i>
+                                <div class="text-xs sm:text-sm font-extrabold text-white" data-i18n="statFrozen">مجمد (IQF)</div>
+                                <div class="text-[11px] text-gray-300 mt-0.5" data-i18n="statFrozenSub">توافر طوال العام</div>
+                            </div>
+                            <div class="bg-forest/90 border border-white/10 rounded-2xl p-3.5">
+                                <i class="fa-solid fa-ship text-citrus text-xl mb-1"></i>
+                                <div class="text-xs sm:text-sm font-extrabold text-white" data-i18n="statLogistics">شحن متكامل</div>
+                                <div class="text-[11px] text-gray-300 mt-0.5" data-i18n="statLogisticsSub">بحري • جوي • بري</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. TARGET MARKETS SECTION ==================== -->
+    <section id="markets" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-leaf font-extrabold text-sm uppercase tracking-wider" data-i18n="marketsTag">نطاق التوزيع والتصدير</span>
+            <h2 class="text-2xl sm:text-4xl font-black text-forest mt-2" data-i18n="marketsTitle">نخدم الأسواق الأوروبية والعربية والسوق المصري</h2>
+            <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="marketsSub">منظومة توريد مرنة تناسب متطلبات المستوردين في الخارج واحتياجات الشركات والفنادق والمصانع داخل مصر.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- European Market -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-mint text-forest flex items-center justify-center text-2xl mb-6 group-hover:bg-forest group-hover:text-white transition">
+                        <i class="fa-solid fa-earth-europe"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-forest mb-3" data-i18n="mktEuTitle">الأسواق الأوروبية (Europe & UK)</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6" data-i18n="mktEuDesc">
+                        تجهيز وتصدير المحاصيل المصرية للمستوردين في أوروبا وبريطانيا مع الالتزام الصارم بحدود متبقيات المبيدات (MRLs) ومواصفات التعبئة الأوروبية.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-700">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-limeFresh"></i>
+                            <span data-i18n="mktEuPt1">فحص معملي مسبق لمتبقيات المبيدات (EU MRLs)</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-limeFresh"></i>
+                            <span data-i18n="mktEuPt2">التوريد من مزارع ومحطات فرز معتمدة للتصدير</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-limeFresh"></i>
+                            <span data-i18n="mktEuPt3">شحن حاويات مبردة (Reefer) وشحن جوي سريع</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-5 border-t border-gray-100">
+                    <a href="#rfq" onclick="presetMarket('Europe')" class="text-forest font-extrabold text-sm hover:text-leaf flex items-center gap-2">
+                        <span data-i18n="mktCta">اطلب تسعير للسوق الأوروبي</span>
+                        <i class="fa-solid fa-arrow-left rtl:rotate-0 ltr:rotate-180 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Arab Market -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-sky-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-forest mb-3" data-i18n="mktArabTitle">الدول العربية والخليجية</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6" data-i18n="mktArabDesc">
+                        تصدير سريع ومنتظم إلى السعودية، الإمارات، الكويت، قطر، سلطنة عمان، الأردن، وباقي الدول العربية براً وبحراً وجواً.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-700">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-sky-500"></i>
+                            <span data-i18n="mktArabPt1">مطابقة تامة للمواصفات القياسية الخليجية والعربية</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-sky-500"></i>
+                            <span data-i18n="mktArabPt2">شحن جوي يومي وبرادات برية مجهزة</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-sky-500"></i>
+                            <span data-i18n="mktArabPt3">توفير كافة الأصناف الطازجة والمجمدة (IQF)</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-5 border-t border-gray-100">
+                    <a href="#rfq" onclick="presetMarket('Arab')" class="text-forest font-extrabold text-sm hover:text-sky-600 flex items-center gap-2">
+                        <span data-i18n="mktCtaArab">اطلب تسعير للسوق العربي</span>
+                        <i class="fa-solid fa-arrow-left rtl:rotate-0 ltr:rotate-180 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Egyptian Local Market -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-citrus flex items-center justify-center text-2xl mb-6 group-hover:bg-citrus group-hover:text-white transition">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-forest mb-3" data-i18n="mktEgTitle">السوق المحلي في مصر (B2B)</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6" data-i18n="mktEgDesc">
+                        توريد المحاصيل الطازجة والمجمدة بجودة التصدير (فرز أول) للسلاسل التجارية، الهايبر ماركت، الفنادق، المطاعم، ومصانع الأغذية في مصر.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-700">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-citrus"></i>
+                            <span data-i18n="mktEgPt1">أسعار تنافسية مباشرة من المزارع والمحطات</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-citrus"></i>
+                            <span data-i18n="mktEgPt2">توريد كميات مرنة (تجزئة B2B أو جملة بالطن)</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-citrus"></i>
+                            <span data-i18n="mktEgPt3">انتظام التوريد على مدار العام لكافة المحافظات</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-5 border-t border-gray-100">
+                    <a href="#rfq" onclick="presetMarket('Egypt')" class="text-forest font-extrabold text-sm hover:text-citrus flex items-center gap-2">
+                        <span data-i18n="mktCtaEg">اطلب توريد للسوق المصري</span>
+                        <i class="fa-solid fa-arrow-left rtl:rotate-0 ltr:rotate-180 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. COMPREHENSIVE PRODUCTS CATALOG ==================== -->
+    <section id="products" class="py-16 sm:py-24 bg-white border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-leaf font-extrabold text-sm uppercase tracking-wider" data-i18n="prodTag">كتالوج بافاريا الشامل</span>
+                    <h2 class="text-2xl sm:text-4xl font-black text-forest mt-2" data-i18n="prodTitle">جميع المحاصيل الطازجة والمجمدة (IQF)</h2>
+                    <p class="text-gray-600 text-sm mt-2" data-i18n="prodSub">نوفر كافة أنواع الفواكه والخضروات المصرية بأحجام وتعبئات مخصصة حسب طلب كل عميل.</p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="flex flex-wrap gap-2" id="productFilters">
+                    <button onclick="filterProducts('all')" class="filter-btn active bg-forest text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition" data-filter="all" data-i18n="filterAll">الكل (18 محصول)</button>
+                    <button onclick="filterProducts('fresh-fruit')" class="filter-btn bg-gray-100 text-gray-700 hover:bg-mint px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition" data-filter="fresh-fruit" data-i18n="filterFruit">فواكه طازجة</button>
+                    <button onclick="filterProducts('fresh-veg')" class="filter-btn bg-gray-100 text-gray-700 hover:bg-mint px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition" data-filter="fresh-veg" data-i18n="filterVeg">خضروات طازجة</button>
+                    <button onclick="filterProducts('frozen')" class="filter-btn bg-gray-100 text-gray-700 hover:bg-sky-50 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition" data-filter="frozen" data-i18n="filterFrozen">مجمدات (IQF)</button>
+                </div>
+            </div>
+
+            <!-- Search Bar for Crops -->
+            <div class="mb-8 max-w-md">
+                <div class="relative">
+                    <i class="fa-solid fa-magnifying-glass absolute top-3.5 right-4 rtl:right-4 ltr:left-4 text-gray-400"></i>
+                    <input type="text" id="cropSearchInput" onkeyup="searchProducts()" placeholder="ابحث عن محصول (مثال: برتقال، فراولة، بطاطس، بامية...)" class="w-full pr-11 pl-4 rtl:pr-11 rtl:pl-4 ltr:pl-11 ltr:pr-4 py-3 rounded-xl border border-gray-200 bg-sand focus:bg-white focus:border-forest outline-none text-sm transition">
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="productsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Cards injected dynamically by JS -->
+            </div>
+
+            <!-- Custom Crop Note Banner -->
+            <div class="mt-12 bg-mint/60 border border-limeFresh/40 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-forest text-limeFresh flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-forest text-base" data-i18n="customCropTitle">هل تبحث عن محصول زراعي مصري آخر أو تعبئة خاصة؟</h4>
+                        <p class="text-xs sm:text-sm text-gray-700 mt-0.5" data-i18n="customCropDesc">نعمل على توفير جميع المحاصيل الزراعية المصرية حسب الموسم والمواصفات المطلوبة لشحنتك.</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/201020852540?text=مرحباً%20بافاريا%20M.K،%20أبحث%20عن%20توفير%20محصول%20بمواصفات%20خاصة." target="_blank" class="shrink-0 bg-forest hover:bg-leaf text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl transition flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-limeFresh text-base"></i>
+                    <span data-i18n="customCropBtn">اسألنا على واتساب</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE EXPORT SEASON CALENDAR ==================== -->
+    <section id="calendar" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl shadow-md border border-gray-100 p-6 sm:p-10">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+                <div>
+                    <span class="text-leaf font-extrabold text-sm uppercase tracking-wider" data-i18n="calTag">جدول التوريد السنوي</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-forest mt-1" data-i18n="calTitle">مواسم التصدير والتوافر على مدار العام</h2>
+                    <p class="text-gray-600 text-sm mt-2" data-i18n="calSub">تخطيط شامل يوضح شهور توافر المحاصيل الطازجة والمنتجات المجمدة (IQF) طوال الـ 12 شهراً.</p>
+                </div>
+
+                <!-- Legend & Category Filter -->
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                    <div class="flex flex-wrap items-center gap-4 text-xs font-bold bg-sand px-4 py-2.5 rounded-xl border border-gray-200">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-3.5 h-3.5 rounded bg-limeFresh inline-block"></span>
+                            <span data-i18n="legFresh">طازج (Fresh)</span>
+                        </span>
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-3.5 h-3.5 rounded bg-iceBlue inline-block"></span>
+                            <span data-i18n="legFrozen">مجمد (IQF)</span>
+                        </span>
+                    </div>
+
+                    <select id="calFilter" onchange="renderCalendar()" class="bg-gray-50 border border-gray-200 text-forest font-bold text-sm rounded-xl px-4 py-2.5 focus:outline-none focus:border-forest">
+                        <option value="all" data-i18n="calOptAll">جميع المحاصيل</option>
+                        <option value="fruit" data-i18n="calOptFruit">الفواكه فقط</option>
+                        <option value="veg" data-i18n="calOptVeg">الخضروات فقط</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Responsive Table Wrapper -->
+            <div class="overflow-x-auto table-scroll rounded-2xl border border-gray-200">
+                <table class="w-full text-sm text-right rtl:text-right ltr:text-left border-collapse min-w-[820px]">
+                    <thead>
+                        <tr class="bg-forest text-white">
+                            <th class="py-3.5 px-4 font-bold sticky right-0 rtl:right-0 ltr:left-0 bg-forest z-10 min-w-[190px]" data-i18n="thCrop">المحصول</th>
+                            <th class="py-3.5 px-3 font-bold text-center" data-i18n="thStatus">النوع</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m1">يناير</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m2">فبراير</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m3">مارس</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m4">أبريل</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m5">مايو</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m6">يونيو</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m7">يوليو</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m8">أغسطس</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m9">سبتمبر</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m10">أكتوبر</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m11">نوفمبر</th>
+                            <th class="py-3.5 px-2 text-center font-semibold" data-i18n="m12">ديسمبر</th>
+                        </tr>
+                    </thead>
+                    <tbody id="calendarBody" class="divide-y divide-gray-200 bg-white">
+                        <!-- Rows injected via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. QUALITY ASSURANCE & INSPECTION (NO FAKE CERTS) ==================== -->
+    <section id="quality" class="py-16 sm:py-20 bg-forest text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-limeFresh font-extrabold text-sm uppercase tracking-wider" data-i18n="qualTag">الالتزام والرقابة على الجودة</span>
+                <h2 class="text-2xl sm:text-4xl font-black mt-2" data-i18n="qualTitle">معايير الفحص وسلامة الغذاء في بافاريا</h2>
+                <p class="text-mint/85 text-sm sm:text-base mt-3" data-i18n="qualSub">نضمن لعملائنا في أوروبا والدول العربية ومصر مطابقة كل شحنة للمواصفات الفنية والصحية عبر منظومة رقابة دقيقة من المزرعة حتى ميناء الوصول.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-6 hover:bg-white/15 transition">
+                    <div class="w-12 h-12 rounded-xl bg-limeFresh/20 text-limeFresh flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-flask-vial"></i>
+                    </div>
+                    <h4 class="font-extrabold text-lg mb-2" data-i18n="qCard1Title">تحليل متبقيات المبيدات</h4>
+                    <p class="text-xs sm:text-sm text-gray-200 leading-relaxed" data-i18n="qCard1Desc">إجراء فحوصات معملية معتمدة قبل الشحن للتأكد من مطابقة المحاصيل لحدود متبقيات المبيدات الأوروبية (EU MRLs) والخليجية.</p>
+                </div>
+
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-6 hover:bg-white/15 transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-400/20 text-sky-400 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-handshake-angle"></i>
+                    </div>
+                    <h4 class="font-extrabold text-lg mb-2" data-i18n="qCard2Title">مزارع ومحطات معتمدة</h4>
+                    <p class="text-xs sm:text-sm text-gray-200 leading-relaxed" data-i18n="qCard2Desc">ننتقي محاصيلنا مباشرة من كبرى المزارع ومحطات الفرز والتعبئة والتجميد (IQF) المعتمدة للتصدير في مصر لضمان أعلى جودة فرز.</p>
+                </div>
+
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-6 hover:bg-white/15 transition">
+                    <div class="w-12 h-12 rounded-xl bg-limeFresh/20 text-limeFresh flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-temperature-low"></i>
+                    </div>
+                    <h4 class="font-extrabold text-lg mb-2" data-i18n="qCard3Title">سلسلة تبريد متكاملة</h4>
+                    <p class="text-xs sm:text-sm text-gray-200 leading-relaxed" data-i18n="qCard3Desc">الحفاظ على درجات الحرارة المثالية أثناء التبريد المبدئي (Pre-cooling) والتجميد السريع والشحن في حاويات مبردة (Reefer).</p>
+                </div>
+
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-6 hover:bg-white/15 transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-400/20 text-citrus flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h4 class="font-extrabold text-lg mb-2" data-i18n="qCard4Title">فحص الجودة قبل التحميل</h4>
+                    <p class="text-xs sm:text-sm text-gray-200 leading-relaxed" data-i18n="qCard4Desc">إشراف ميداني على عمليات الفرز، التدريج، الوزن، والتغليف مع إرسال صور وتقارير فحص الشحنة للعميل قبل التحرك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. INTERACTIVE RFQ FORM (WHATSAPP + EMAIL) ==================== -->
+    <section id="rfq" class="py-16 sm:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
+            <div class="bg-gradient-to-r from-forest to-leaf text-white px-6 sm:px-10 py-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-black" data-i18n="rfqTitle">اطلب عرض أسعار (Request a Quote)</h2>
+                    <p class="text-mint text-sm mt-1.5" data-i18n="rfqSub">حدد تفاصيل طلبك وأرسله مباشرة عبر الواتساب أو البريد الإلكتروني للرد الفوري.</p>
+                </div>
+                <div class="text-xs bg-white/10 border border-white/20 px-4 py-2.5 rounded-xl font-bold">
+                    <span class="block text-limeFresh">BAVARIA M.K</span>
+                    <span dir="ltr">+20 102 085 2540</span>
+                </div>
+            </div>
+
+            <form id="rfqForm" onsubmit="handleRfqEmail(event)" class="p-6 sm:p-10 space-y-6">
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <!-- Company Name -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblCompany">اسم الشركة / العميل *</label>
+                        <input type="text" required id="inpCompany" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-forest focus:ring-2 focus:ring-mint outline-none transition" placeholder="مثال: شركة الأفق للاستيراد">
+                    </div>
+
+                    <!-- Contact Phone / WhatsApp -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblContact">رقم الهاتف / واتساب *</label>
+                        <input type="text" required id="inpContact" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-forest focus:ring-2 focus:ring-mint outline-none transition" placeholder="+20 102 085 2540">
+                    </div>
+
+                    <!-- Target Market -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblMarket">السوق المستهدف *</label>
+                        <select id="inpMarket" required class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:border-forest focus:ring-2 focus:ring-mint outline-none transition">
+                            <option value="Europe (EU / UK)" data-i18n="optEu">التصدير إلى أوروبا (Europe / UK)</option>
+                            <option value="Arab Countries (GCC / MENA)" data-i18n="optArab">التصدير إلى الدول العربية (Arab / GCC)</option>
+                            <option value="Egyptian Local Market (B2B)" data-i18n="optEg">السوق المحلي في مصر (فنادق / سلاسل / مصانع)</option>
+                        </select>
+                    </div>
+
+                    <!-- Crop Selection -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblCrop">المحصول المطلوب *</label>
+                        <select id="inpCrop" required class="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:border-forest focus:ring-2 focus:ring-mint outline-none transition">
+                            <option value="Valencia & Navel Oranges (Fresh)">برتقال فالنسيا وبصرة طازج (Valencia & Navel Oranges)</option>
+                            <option value="Fresh Strawberries">فراولة طازجة (Fresh Strawberries)</option>
+                            <option value="Table Grapes (Flame / Superior / Crimson)">عنب طازج (Table Grapes)</option>
+                            <option value="Wonderful Pomegranates">رمان وندرفول (Pomegranates)</option>
+                            <option value="Fresh Mangoes (Keitt / Kent / Zebda)">مانجو طازج (Fresh Mangoes)</option>
+                            <option value="Lemons & Mandarins">ليمون ويوسفي (Lemons & Mandarins)</option>
+                            <option value="Export Potatoes (Spunta / Cara / Diamond)">بطاطس تصدير (Export Potatoes)</option>
+                            <option value="Red & Golden Onions">بصل أحمر وذهبي (Red & Golden Onions)</option>
+                            <option value="Sweet Potatoes (Beauregard)">بطاطا حلوة (Sweet Potatoes)</option>
+                            <option value="Fresh & Dry Garlic">ثوم طازج ومجفف (Garlic)</option>
+                            <option value="Fine Green Beans & Artichokes">فاصوليا خضراء وخرشوف (Green Beans & Artichokes)</option>
+                            <option value="Iceberg Lettuce & Colored Peppers">خس كابوتشا وفلفل ألوان (Iceberg & Peppers)</option>
+                            <option value="IQF Frozen Strawberries">فراولة مجمدة (IQF Strawberries)</option>
+                            <option value="IQF Mango Chunks & Pulp">مانجو مجمدة (IQF Mango)</option>
+                            <option value="IQF Okra & Molokhia">بامية وملوخية مجمدة (IQF Okra & Molokhia)</option>
+                            <option value="IQF Green Peas, Mixed Veg & French Fries">بسلة وخضروات مشكلة وبطاطس مجمدة (IQF Veg & Fries)</option>
+                            <option value="IQF Artichoke Bottoms & Broccoli">خرشوف وبروكلي مجمد (IQF Artichoke & Broccoli)</option>
+                            <option value="Multiple / Custom Crops">أكثر من محصول (تشكيلة متنوعة)</option>
+                        </select>
+                    </div>
+
+                    <!-- Quantity -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblQty">الكمية التقديرية *</label>
+                        <input type="text" required id="inpQty" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-forest focus:ring-2 focus:ring-mint outline-none transition" placeholder="مثال: 1 حاوية 40 قدم أو 5 طن">
+                    </div>
+
+                    <!-- Destination Port / City -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblDest">ميناء الوصول / المحافظة *</label>
+                        <input type="text" required id="inpDest" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-forest focus:ring-2 focus:ring-mint outline-none transition" placeholder="مثال: روتردام / جدة / دبي / القاهرة">
+                    </div>
+                </div>
+
+                <!-- Notes -->
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-2" data-i18n="lblNotes">مواصفات التعبئة أو ملاحظات إضافية</label>
+                    <textarea id="inpNotes" rows="3" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-forest focus:ring-2 focus:ring-mint outline-none transition" placeholder="كراتين تلسكوبية 15 كجم، بونيت 250 جم، شكاير 25 كجم، كراتين مجمد 10 كجم..."></textarea>
+                </div>
+
+                <!-- Dual Submit Buttons: WhatsApp Direct & Email -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <button type="button" onclick="sendRfqViaWhatsApp()" class="flex-1 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-black px-6 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-3 text-base">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span data-i18n="btnSubmitWa">إرسال الطلب عبر واتساب مباشرة</span>
+                    </button>
+
+                    <button type="submit" class="flex-1 bg-forest hover:bg-leaf text-white font-extrabold px-6 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-3 text-base">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span data-i18n="btnSubmitEmail">إرسال عبر البريد الإلكتروني</span>
+                    </button>
+                </div>
+            </form>
+
+            <!-- Custom Message Box Feedback -->
+            <div id="rfqSuccessBox" class="hidden mx-6 sm:mx-10 mb-8 p-6 rounded-2xl bg-mint border border-limeFresh text-forest">
+                <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-full bg-leaf text-white flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold text-lg" data-i18n="msgSuccessTitle">تم تجهيز طلبك بنجاح!</h4>
+                        <p id="rfqSummaryText" class="text-sm text-gray-700 mt-1"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. FOOTER ==================== -->
+    <footer class="bg-forest text-white pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-gray-900 p-1 flex items-center justify-center">
+                            <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 58 A38 38 0 0 1 98 58" fill="none" stroke="#65B741" stroke-width="5"/>
+                                <path d="M26 70 A38 38 0 0 0 94 70" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+                                <path d="M43 60 C38 45, 42 30, 54 25 C55 38, 50 50, 43 60 Z" fill="#65B741"/>
+                                <text x="64" y="64" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22">M.K</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-black text-xl font-jakarta tracking-tight">BAVARIA <span class="text-limeFresh text-sm">M.K</span></span>
+                            <span class="block text-xs text-mint" data-i18n="brandSub">بافاريا للتصدير الزراعي</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed" data-i18n="footerAbout">
+                        بافاريا للتصدير الزراعي (M.K) — شركة مصرية متخصصة في تصدير وتوريد كافة الفواكه والخضروات الطازجة والمجمدة (IQF) إلى الأسواق الأوروبية، الدول العربية، والسوق المحلي المصري.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-lg mb-4 text-limeFresh" data-i18n="footerDepts">تواصل مع إدارة المبيعات والتصدير</h4>
+                    <ul class="space-y-3 text-sm text-gray-200">
+                        <li>
+                            <a href="https://wa.me/201020852540" target="_blank" class="hover:text-limeFresh transition flex items-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-[#25D366] text-lg"></i>
+                                <span dir="ltr" class="font-bold">+20 102 085 2540</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+201020852540" class="hover:text-limeFresh transition flex items-center gap-2.5">
+                                <i class="fa-solid fa-phone text-sky-400"></i>
+                                <span dir="ltr">+20 102 085 2540</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:mostafaabdaljwad3@gmail.com" class="hover:text-sky-300 transition flex items-center gap-2.5">
+                                <i class="fa-solid fa-envelope text-citrus"></i>
+                                <span>mostafaabdaljwad3@gmail.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-lg mb-4 text-limeFresh" data-i18n="footerLocation">نطاق العمليات والأسواق</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-200">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-limeFresh mt-1"></i>
+                            <span data-i18n="footerAddr">جمهورية مصر العربية — التجهيز والشحن من كبرى المزارع ومحطات التصدير المعتمدة في مصر.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-globe text-sky-400 mt-1"></i>
+                            <span data-i18n="footerMarketsList">أوروبا • الخليج والدول العربية • السوق المحلي المصري</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs text-gray-400">
+                <span data-i18n="footerCopy">© 2026 بافاريا للتصدير الزراعي (BAVARIA M.K). جميع الحقوق محفوظة.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        let currentLang = 'ar';
+
+        const translations = {
+            ar: {
+                topLocation: "مصر — تصدير عالمي وتوريد محلي",
+                brandSub: "بافاريا للتصدير الزراعي | FRESH & FROZEN",
+                navMarkets: "أسواقنا",
+                navProducts: "جميع المحاصيل",
+                navCalendar: "مواسم التصدير",
+                navQuality: "الجودة والفحص",
+                navRfq: "اطلب عرض سعر",
+                heroBadge: "بافاريا للتصدير الزراعي M.K — من مزارع مصر إلى العالم",
+                heroTitle: "توريد وتصدير كافة الفواكه والخضروات المصرية الطازجة والمجمدة (IQF)",
+                heroDesc: "نربط أجود المحاصيل الزراعية المصرية مباشرة بالأسواق الأوروبية، الدول العربية والخليجية، وكبرى السلاسل التجارية والفنادق في السوق المحلي المصري — بأعلى معايير الفرز والتعبئة وسلامة الغذاء.",
+                heroBtnQuote: "اطلب عرض أسعار الآن",
+                heroBtnWa: "تواصل واتساب مباشر",
+                heroBtnProducts: "تصفح المحاصيل",
+                heroImgCaption: "توريد مباشر من المزارع ومحطات التجهيز المعتمدة",
+                statFresh: "طازج (Fresh)",
+                statFreshSub: "فواكه وخضروات",
+                statFrozen: "مجمد (IQF)",
+                statFrozenSub: "توافر طوال العام",
+                statLogistics: "شحن متكامل",
+                statLogisticsSub: "بحري • جوي • بري",
+                marketsTag: "نطاق التوزيع والتصدير",
+                marketsTitle: "نخدم الأسواق الأوروبية والعربية والسوق المصري",
+                marketsSub: "منظومة توريد مرنة تناسب متطلبات المستوردين في الخارج واحتياجات الشركات والفنادق والمصانع داخل مصر.",
+                mktEuTitle: "الأسواق الأوروبية (Europe & UK)",
+                mktEuDesc: "تجهيز وتصدير المحاصيل المصرية للمستوردين في أوروبا وبريطانيا مع الالتزام الصارم بحدود متبقيات المبيدات (MRLs) ومواصفات التعبئة الأوروبية.",
+                mktEuPt1: "فحص معملي مسبق لمتبقيات المبيدات (EU MRLs)",
+                mktEuPt2: "التوريد من مزارع ومحطات فرز معتمدة للتصدير",
+                mktEuPt3: "شحن حاويات مبردة (Reefer) وشحن جوي سريع",
+                mktCta: "اطلب تسعير للسوق الأوروبي",
+                mktArabTitle: "الدول العربية والخليجية",
+                mktArabDesc: "تصدير سريع ومنتظم إلى السعودية، الإمارات، الكويت، قطر، سلطنة عمان، الأردن، وباقي الدول العربية براً وبحراً وجواً.",
+                mktArabPt1: "مطابقة تامة للمواصفات القياسية الخليجية والعربية",
+                mktArabPt2: "شحن جوي يومي وبرادات برية مجهزة",
+                mktArabPt3: "توفير كافة الأصناف الطازجة والمجمدة (IQF)",
+                mktCtaArab: "اطلب تسعير للسوق العربي",
+                mktEgTitle: "السوق المحلي في مصر (B2B)",
+                mktEgDesc: "توريد المحاصيل الطازجة والمجمدة بجودة التصدير (فرز أول) للسلاسل التجارية، الهايبر ماركت، الفنادق، المطاعم، ومصانع الأغذية في مصر.",
+                mktEgPt1: "أسعار تنافسية مباشرة من المزارع والمحطات",
+                mktEgPt2: "توريد كميات مرنة (تجزئة B2B أو جملة بالطن)",
+                mktEgPt3: "انتظام التوريد على مدار العام لكافة المحافظات",
+                mktCtaEg: "اطلب توريد للسوق المصري",
+                prodTag: "كتالوج بافاريا الشامل",
+                prodTitle: "جميع المحاصيل الطازجة والمجمدة (IQF)",
+                prodSub: "نوفر كافة أنواع الفواكه والخضروات المصرية بأحجام وتعبئات مخصصة حسب طلب كل عميل.",
+                filterAll: "الكل (18 محصول)",
+                filterFruit: "فواكه طازجة",
+                filterVeg: "خضروات طازجة",
+                filterFrozen: "مجمدات (IQF)",
+                customCropTitle: "هل تبحث عن محصول زراعي مصري آخر أو تعبئة خاصة؟",
+                customCropDesc: "نعمل على توفير جميع المحاصيل الزراعية المصرية حسب الموسم والمواصفات المطلوبة لشحنتك.",
+                customCropBtn: "اسألنا على واتساب",
+                calTag: "جدول التوريد السنوي",
+                calTitle: "مواسم التصدير والتوافر على مدار العام",
+                calSub: "تخطيط شامل يوضح شهور توافر المحاصيل الطازجة والمنتجات المجمدة (IQF) طوال الـ 12 شهراً.",
+                legFresh: "طازج (Fresh)",
+                legFrozen: "مجمد (IQF)",
+                calOptAll: "جميع المحاصيل",
+                calOptFruit: "الفواكه فقط",
+                calOptVeg: "الخضروات فقط",
+                thCrop: "المحصول",
+                thStatus: "النوع",
+                m1: "يناير", m2: "فبراير", m3: "مارس", m4: "أبريل", m5: "مايو", m6: "يونيو",
+                m7: "يوليو", m8: "أغسطس", m9: "سبتمبر", m10: "أكتوبر", m11: "نوفمبر", m12: "ديسمبر",
+                qualTag: "الالتزام والرقابة على الجودة",
+                qualTitle: "معايير الفحص وسلامة الغذاء في بافاريا",
+                qualSub: "نضمن لعملائنا في أوروبا والدول العربية ومصر مطابقة كل شحنة للمواصفات الفنية والصحية عبر منظومة رقابة دقيقة من المزرعة حتى ميناء الوصول.",
+                qCard1Title: "تحليل متبقيات المبيدات",
+                qCard1Desc: "إجراء فحوصات معملية معتمدة قبل الشحن للتأكد من مطابقة المحاصيل لحدود متبقيات المبيدات الأوروبية (EU MRLs) والخليجية.",
+                qCard2Title: "مزارع ومحطات معتمدة",
+                qCard2Desc: "ننتقي محاصيلنا مباشرة من كبرى المزارع ومحطات الفرز والتعبئة والتجميد (IQF) المعتمدة للتصدير في مصر لضمان أعلى جودة فرز.",
+                qCard3Title: "سلسلة تبريد متكاملة",
+                qCard3Desc: "الحفاظ على درجات الحرارة المثالية أثناء التبريد المبدئي (Pre-cooling) والتجميد السريع والشحن في حاويات مبردة (Reefer).",
+                qCard4Title: "فحص الجودة قبل التحميل",
+                qCard4Desc: "إشراف ميداني على عمليات الفرز، التدريج، الوزن، والتغليف مع إرسال صور وتقارير فحص الشحنة للعميل قبل التحرك.",
+                rfqTitle: "اطلب عرض أسعار (Request a Quote)",
+                rfqSub: "حدد تفاصيل طلبك وأرسله مباشرة عبر الواتساب أو البريد الإلكتروني للرد الفوري.",
+                lblCompany: "اسم الشركة / العميل *",
+                lblContact: "رقم الهاتف / واتساب *",
+                lblMarket: "السوق المستهدف *",
+                optEu: "التصدير إلى أوروبا (Europe / UK)",
+                optArab: "التصدير إلى الدول العربية (Arab / GCC)",
+                optEg: "السوق المحلي في مصر (فنادق / سلاسل / مصانع)",
+                lblCrop: "المحصول المطلوب *",
+                lblQty: "الكمية التقديرية *",
+                lblDest: "ميناء الوصول / المحافظة *",
+                lblNotes: "مواصفات التعبئة أو ملاحظات إضافية",
+                btnSubmitWa: "إرسال الطلب عبر واتساب مباشرة",
+                btnSubmitEmail: "إرسال عبر البريد الإلكتروني",
+                msgSuccessTitle: "تم تجهيز طلبك بنجاح!",
+                footerAbout: "بافاريا للتصدير الزراعي (M.K) — شركة مصرية متخصصة في تصدير وتوريد كافة الفواكه والخضروات الطازجة والمجمدة (IQF) إلى الأسواق الأوروبية، الدول العربية، والسوق المحلي المصري.",
+                footerDepts: "تواصل مع إدارة المبيعات والتصدير",
+                footerLocation: "نطاق العمليات والأسواق",
+                footerAddr: "جمهورية مصر العربية — التجهيز والشحن من كبرى المزارع ومحطات التصدير المعتمدة في مصر.",
+                footerMarketsList: "أوروبا • الخليج والدول العربية • السوق المحلي المصري",
+                footerCopy: "© 2026 بافاريا للتصدير الزراعي (BAVARIA M.K). جميع الحقوق محفوظة.",
+                orderBtn: "اطلب عرض سعر",
+                waCropBtn: "واتساب"
+            },
+            en: {
+                topLocation: "Egypt — Global Export & Local B2B Supply",
+                brandSub: "BAVARIA AGRO EXPORTS | FRESH & FROZEN",
+                navMarkets: "Target Markets",
+                navProducts: "All Crops",
+                navCalendar: "Export Calendar",
+                navQuality: "Quality & Inspection",
+                navRfq: "Request a Quote",
+                heroBadge: "Bavaria Agro Exports M.K — From Egyptian Farms to the World",
+                heroTitle: "Exporting & Supplying All Fresh and IQF Frozen Egyptian Fruits & Vegetables",
+                heroDesc: "We connect Egypt's finest agricultural harvests directly with European importers, Arab & GCC markets, and leading Egyptian retail chains and hotels—ensuring top grading, custom packaging, and strict food safety.",
+                heroBtnQuote: "Request a Quote Now",
+                heroBtnWa: "Direct WhatsApp Chat",
+                heroBtnProducts: "Browse All Crops",
+                heroImgCaption: "Direct Sourcing from Certified Egyptian Farms & Packhouses",
+                statFresh: "Fresh Produce",
+                statFreshSub: "Fruits & Vegetables",
+                statFrozen: "IQF Frozen",
+                statFrozenSub: "Year-Round Supply",
+                statLogistics: "Full Logistics",
+                statLogisticsSub: "Sea • Air • Land",
+                marketsTag: "Our Distribution Reach",
+                marketsTitle: "Serving European, Arab, and Egyptian Local Markets",
+                marketsSub: "A flexible supply chain tailored to international import regulations as well as local B2B requirements across Egypt.",
+                mktEuTitle: "European Markets (EU & UK)",
+                mktEuDesc: "Preparing and exporting Egyptian produce to European and UK buyers with strict compliance to EU MRLs and retail packaging specs.",
+                mktEuPt1: "Pre-shipment lab testing for EU MRL compliance",
+                mktEuPt2: "Sourced from export-approved farms & grading stations",
+                mktEuPt3: "Reefer sea containers & express air freight",
+                mktCta: "Request EU Market Quote",
+                mktArabTitle: "Arab & GCC Markets",
+                mktArabDesc: "Fast, scheduled shipments to Saudi Arabia, UAE, Kuwait, Qatar, Oman, Jordan, and across the Arab world via air, sea, and land.",
+                mktArabPt1: "Full adherence to GCC & Arab import standards",
+                mktArabPt2: "Daily air freight & refrigerated overland trucks",
+                mktArabPt3: "Complete range of Fresh & IQF Frozen varieties",
+                mktCtaArab: "Request Arab Market Quote",
+                mktEgTitle: "Egyptian Local Market (B2B)",
+                mktEgDesc: "Supplying Class-A export-grade fresh and frozen produce to hypermarkets, hotels, resorts, restaurants, and food factories in Egypt.",
+                mktEgPt1: "Competitive direct pricing from farms & stations",
+                mktEgPt2: "Flexible volumes (B2B wholesale & bulk tonnage)",
+                mktEgPt3: "Consistent year-round delivery across Egypt",
+                mktCtaEg: "Request Local Egypt Supply",
+                prodTag: "Bavaria Complete Catalog",
+                prodTitle: "All Fresh & IQF Frozen Crops",
+                prodSub: "We supply all Egyptian fruits and vegetables with customizable sizes and packaging tailored to every client.",
+                filterAll: "All (18 Crops)",
+                filterFruit: "Fresh Fruits",
+                filterVeg: "Fresh Vegetables",
+                filterFrozen: "Frozen (IQF)",
+                customCropTitle: "Looking for another Egyptian crop or custom packaging?",
+                customCropDesc: "We source and prepare all seasonal Egyptian agricultural products according to your exact specifications.",
+                customCropBtn: "Ask Us on WhatsApp",
+                calTag: "Annual Supply Planning",
+                calTitle: "12-Month Export & Availability Calendar",
+                calSub: "Comprehensive overview showing fresh harvest windows and year-round IQF frozen availability across all 12 months.",
+                legFresh: "Fresh Season",
+                legFrozen: "IQF Frozen",
+                calOptAll: "All Crops",
+                calOptFruit: "Fruits Only",
+                calOptVeg: "Vegetables Only",
+                thCrop: "Crop",
+                thStatus: "Format",
+                m1: "Jan", m2: "Feb", m3: "Mar", m4: "Apr", m5: "May", m6: "Jun",
+                m7: "Jul", m8: "Aug", m9: "Sep", m10: "Oct", m11: "Nov", m12: "Dec",
+                qualTag: "Quality Assurance & Control",
+                qualTitle: "Inspection & Food Safety Standards at Bavaria",
+                qualSub: "We ensure every shipment meets technical and phytosanitary standards for Europe, Arab markets, and Egypt through strict farm-to-port supervision.",
+                qCard1Title: "Pesticide Residue Lab Testing",
+                qCard1Desc: "Accredited pre-shipment laboratory analysis ensuring full compliance with European (EU MRLs) and GCC residue limits.",
+                qCard2Title: "Approved Partner Farms & Stations",
+                qCard2Desc: "Direct sourcing from Egypt's top export-approved farms, sorting packhouses, and IQF freezing facilities.",
+                qCard3Title: "Unbroken Cold Chain",
+                qCard3Desc: "Strict temperature control during pre-cooling, rapid IQF freezing, and transit inside calibrated Reefer containers.",
+                qCard4Title: "Pre-Loading Quality Inspection",
+                qCard4Desc: "On-site supervision of sorting, grading, weight, and packing with photo & inspection reports shared before dispatch.",
+                rfqTitle: "Request a Quote (RFQ)",
+                rfqSub: "Enter your order details and send directly via WhatsApp or Email for a fast quotation.",
+                lblCompany: "Company / Buyer Name *",
+                lblContact: "Phone / WhatsApp Number *",
+                lblMarket: "Target Market *",
+                optEu: "Export to Europe (EU / UK)",
+                optArab: "Export to Arab Countries (GCC / MENA)",
+                optEg: "Egyptian Local Market (Hotels / Retail / Factories)",
+                lblCrop: "Required Crop *",
+                lblQty: "Estimated Quantity *",
+                lblDest: "Destination Port / City *",
+                lblNotes: "Packaging Specs or Additional Notes",
+                btnSubmitWa: "Send Directly via WhatsApp",
+                btnSubmitEmail: "Send via Email",
+                msgSuccessTitle: "Your Request is Ready!",
+                footerAbout: "Bavaria Agro Exports (M.K) — An Egyptian agricultural export and supply company specializing in all Fresh & IQF Frozen fruits and vegetables for Europe, Arab markets, and Egypt.",
+                footerDepts: "Contact Export & Sales",
+                footerLocation: "Operations & Markets",
+                footerAddr: "Arab Republic of Egypt — Sourcing & shipping from premier export-approved farms and packhouses across Egypt.",
+                footerMarketsList: "Europe • GCC & Arab World • Egyptian Local Market",
+                footerCopy: "© 2026 Bavaria Agro Exports (BAVARIA M.K). All rights reserved.",
+                orderBtn: "Get Quote",
+                waCropBtn: "WhatsApp"
+            }
+        };
+
+        // Comprehensive 18 Crops Catalog (All Major Egyptian Fresh & Frozen Crops)
+        const productsData = [
+            // Fresh Fruits (6)
+            {
+                id: 1, category: 'fresh-fruit',
+                nameAr: 'برتقال فالنسيا وبصرة', nameEn: 'Valencia & Navel Oranges',
+                packAr: 'كراتين تلسكوبية 15 كجم / صناديق مفتوحة / شبك',
+                packEn: '15kg Telescopic Cartons / Open Top / Mesh',
+                img: 'https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+            },
+            {
+                id: 2, category: 'fresh-fruit',
+                nameAr: 'فراولة طازجة (فورتونا / فيستيفال)', nameEn: 'Fresh Strawberries',
+                packAr: 'بونيت 250 جم / 500 جم (كرتونة 2.5 كجم شحن جوي)',
+                packEn: '250g / 500g Punnets (2.5kg Air Freight Carton)',
+                img: 'https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+            },
+            {
+                id: 3, category: 'fresh-fruit',
+                nameAr: 'عنب مائدة (فليم / سوبيريور / كريمسون)', nameEn: 'Table Grapes',
+                packAr: 'بونيت 500 جم أو شنط 4.5 كجم / 5 كجم',
+                packEn: '500g Punnets or 4.5kg / 5kg Carry Bags',
+                img: 'https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+            },
+            {
+                id: 4, category: 'fresh-fruit',
+                nameAr: 'رمان وندرفول (Wonderful)', nameEn: 'Wonderful Pomegranates',
+                packAr: 'كراتين 3.8 كجم / 4.5 كجم / 10 كجم',
+                packEn: '3.8kg / 4.5kg / 10kg Export Cartons',
+                img: 'images/pomegranate.jpeg',
+                badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+            },
+            {
+                id: 5, category: 'fresh-fruit',
+                nameAr: 'مانجو طازج (كيت / كنت / زبدة)', nameEn: 'Fresh Mangoes',
+                packAr: 'كراتين 4 كجم / 5 كجم / 8 كجم حسب الصنف',
+                packEn: '4kg / 5kg / 8kg Cartons by Variety',
+                img: 'https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+            },
+            {
+                id: 6, category: 'fresh-fruit',
+                nameAr: 'ليمون أضاليا وبنزهير ويوسفي', nameEn: 'Lemons & Mandarins',
+                packAr: 'كراتين 15 كجم / 10 كجم / صناديق بلاستيك',
+                packEn: '15kg / 10kg Cartons / Plastic Crates',
+                img: 'https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+            },
+
+            // Fresh Vegetables (6)
+            {
+                id: 7, category: 'fresh-veg',
+                nameAr: 'بطاطس تصدير (سبونتا / كارا / دايموند)', nameEn: 'Export Potatoes',
+                packAr: 'شكاير شبك 10 كجم / 25 كجم أو جامبو 1.25 طن',
+                packEn: '10kg / 25kg Mesh Bags or 1.25T Jumbo Bags',
+                img: 'https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+            },
+            {
+                id: 8, category: 'fresh-veg',
+                nameAr: 'بصل أحمر وذهبي', nameEn: 'Red & Golden Onions',
+                packAr: 'شكاير شبك 10 كجم / 20 كجم / 25 كجم',
+                packEn: '10kg / 20kg / 25kg Mesh Bags',
+                img: 'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+            },
+            {
+                id: 9, category: 'fresh-veg',
+                nameAr: 'بطاطا حلوة (Beauregard)', nameEn: 'Sweet Potatoes',
+                packAr: 'كراتين 6 كجم / 10 كجم / 18 كجم',
+                packEn: '6kg / 10kg / 18kg Heavy-Duty Cartons',
+                img: 'images/sweetpotato.jpeg',
+                badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+            },
+            {
+                id: 10, category: 'fresh-veg',
+                nameAr: 'ثوم طازج ومجفف (أبيض وأحمر)', nameEn: 'Fresh & Dry Garlic',
+                packAr: 'كراتين 5 كجم / 10 كجم أو شكاير شبك',
+                packEn: '5kg / 10kg Cartons or Mesh Bags',
+                img: 'https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+            },
+            {
+                id: 11, category: 'fresh-veg',
+                nameAr: 'فاصوليا خضراء وخرشوف طازج', nameEn: 'Green Beans & Artichokes',
+                packAr: 'كراتين 5 كجم / بونيت للتجزئة الأوروبية',
+                packEn: '5kg Cartons / Retail Punnets',
+                img: 'https://images.unsplash.com/photo-1567375698348-5d9d5ae99de0?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+            },
+            {
+                id: 12, category: 'fresh-veg',
+                nameAr: 'خس كابوتشا وفلفل ألوان وطماطم', nameEn: 'Iceberg Lettuce & Peppers',
+                packAr: 'كراتين تصدير مبردة 5 كجم / 8 كجم / 10 كجم',
+                packEn: '5kg / 8kg / 10kg Ventilated Cartons',
+                img: 'images/lettuce.jpeg',
+                badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+            },
+
+            // Frozen IQF (6)
+            {
+                id: 13, category: 'frozen',
+                nameAr: 'فراولة مجمدة (IQF)', nameEn: 'IQF Frozen Strawberries',
+                packAr: 'كراتين 10 كجم بلك أو عبوات 400 جم / 1 كجم',
+                packEn: '10kg Bulk Cartons or 400g / 1kg Packs',
+                img: 'https://images.unsplash.com/photo-1587393855524-087f83d95bc9?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'مجمد IQF', badgeEn: 'Frozen IQF'
+            },
+            {
+                id: 14, category: 'frozen',
+                nameAr: 'مانجو مجمدة (مكعبات / شرائح / لب)', nameEn: 'IQF Mango Chunks & Pulp',
+                packAr: 'كراتين 10 كجم / عبوات 1 كجم / براميل أسبتيك',
+                packEn: '10kg Cartons / 1kg Packs / Aseptic Drums',
+                img: 'https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'مجمد IQF', badgeEn: 'Frozen IQF'
+            },
+            {
+                id: 16, category: 'frozen',
+                nameAr: 'بسلة وخضروات مشكلة (IQF)', nameEn: 'IQF Green Peas & Mixed Veg',
+                packAr: 'عبوات 400 جم / 900 جم / 2.5 كجم / 10 كجم',
+                packEn: '400g / 900g / 2.5kg / 10kg Cartons',
+                img: 'https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'مجمد IQF', badgeEn: 'Frozen IQF'
+            },
+            
+            {
+                
+         
+                id: 18, category: 'frozen',
+                nameAr: 'خرشوف وبروكلي وقرنبيط مجمد', nameEn: 'IQF Artichokes & Broccoli',
+                packAr: 'كراتين 10 كجم أو عبوات 400 جم / 1 كجم',
+                packEn: '10kg Bulk Cartons or 400g / 1kg Packs',
+                img: 'https://images.unsplash.com/photo-1584270354949-c26b0d5b4a0c?auto=format&fit=crop&w=600&q=80',
+                badgeAr: 'مجمد IQF', badgeEn: 'Frozen IQF'
+            },
+
+{
+    id: 19, category: 'fresh-fruit',
+    nameAr: 'جوافة طازجة', nameEn: 'Fresh Guava',
+    packAr:'2 كجم كرتونه',
+    packEn: '2kg Cartons',
+    img: 'images/guava.jpeg',
+    badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+},
+
+
+{
+    id: 20, category: 'fresh-fruit',
+    nameAr: 'بلح برحي طازج', nameEn: 'Fresh Barhi Dates',
+    packAr: 'كراتين 3 كجم / 5 كجم',
+    packEn: '3kg / 5kg Cartons',
+    img: 'images/barhi.jpeg',
+    badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+},
+{
+    id: 21, category: 'fresh-fruit',
+    nameAr: 'بطيخ طازج', nameEn: 'Fresh Watermelon',
+    packAr: 'كراتين / صناديق حسب الطلب',
+    packEn: 'Cartons / Bins on request',
+    img: 'images/watermelon.jpeg',
+    badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+},
+{
+    id: 22, category: 'fresh-fruit',
+    nameAr: 'كانتلوب طازج', nameEn: 'Fresh Cantaloupe',
+    packAr: 'كراتين 5 كجم / 8 كجم',
+    packEn: '5kg / 8kg Cartons',
+    img: 'images/cantaloupe.jpeg',
+    badgeAr: 'فواكه طازجة', badgeEn: 'Fresh Fruit'
+},
+{
+    id: 23, category: 'fresh-veg',
+    nameAr: 'خرشوف طازج', nameEn: 'Fresh Artichokes',
+    packAr: 'كراتين 5 كجم / 8 كجم',
+    packEn: '5kg / 8kg Cartons',
+    img: 'images/artichoke.jpeg',
+    badgeAr: 'خضروات طازجة', badgeEn: 'Fresh Veg'
+}
+
+        ];
+
+        // 12-Month Export Calendar Data (1 = Fresh, 2 = Frozen IQF)
+        const calendarData = [
+            { type: 'fruit', cropAr: 'برتقال فالنسيا وبصرة', cropEn: 'Valencia & Navel Oranges', statusAr: 'طازج', statusEn: 'Fresh', months: [1,1,1,1,1,0,0,0,0,0,1,1] },
+            { type: 'fruit', cropAr: 'فراولة طازجة', cropEn: 'Fresh Strawberries', statusAr: 'طازج', statusEn: 'Fresh', months: [1,1,1,0,0,0,0,0,0,0,1,1] },
+            { type: 'fruit', cropAr: 'فراولة مجمدة (IQF)', cropEn: 'IQF Strawberries', statusAr: 'مجمد', statusEn: 'Frozen', months: [2,2,2,2,2,2,2,2,2,2,2,2] },
+            { type: 'fruit', cropAr: 'عنب مائدة (فليم / سوبيريور)', cropEn: 'Table Grapes', statusAr: 'طازج', statusEn: 'Fresh', months: [0,0,0,0,1,1,1,1,1,0,0,0] },
+            { type: 'fruit', cropAr: 'رمان وندرفول', cropEn: 'Wonderful Pomegranate', statusAr: 'طازج', statusEn: 'Fresh', months: [0,0,0,0,0,0,0,0,1,1,1,0] },
+            { type: 'fruit', cropAr: 'مانجو (طازج ومجمد IQF)', cropEn: 'Mango (Fresh & IQF)', statusAr: 'مزدوج', statusEn: 'Both', months: [2,2,2,2,2,2,1,1,1,1,2,2] },
+            { type: 'fruit', cropAr: 'ليمون ويوسفي', cropEn: 'Lemons & Mandarins', statusAr: 'طازج', statusEn: 'Fresh', months: [1,1,1,1,0,0,0,0,0,1,1,1] },
+            { type: 'veg', cropAr: 'بطاطس تصدير', cropEn: 'Export Potatoes', statusAr: 'طازج', statusEn: 'Fresh', months: [1,1,1,1,1,1,0,0,0,0,0,1] },
+            { type: 'veg', cropAr: 'بصل أحمر وذهبي', cropEn: 'Red & Golden Onions', statusAr: 'طازج', statusEn: 'Fresh', months: [0,0,1,1,1,1,1,1,1,0,0,0] },
+            { type: 'veg', cropAr: 'بطاطا حلوة', cropEn: 'Sweet Potatoes', statusAr: 'طازج', statusEn: 'Fresh', months: [1,1,0,0,0,0,1,1,1,1,1,1] },
+            { type: 'veg', cropAr: 'ثوم طازج ومجفف', cropEn: 'Fresh & Dry Garlic', statusAr: 'طازج', statusEn: 'Fresh', months: [0,1,1,1,1,1,1,0,0,0,0,0] },
+
+            { type: 'fruit', cropAr: 'جوافة', cropEn: 'Guava', statusAr: 'متاح', statusEn: 'Fresh', months: [8, 9, 10, 11, 12] },
+{ type: 'fruit', cropAr: 'بلح برحي', cropEn: 'Barhi Dates', statusAr: 'متاح', statusEn: 'Fresh', months: [8, 9, 10] },
+{ type: 'fruit', cropAr: 'بطيخ', cropEn: 'Watermelon', statusAr: 'متاح', statusEn: 'Fresh', months: [4, 5, 6, 7, 8, 9] },
+{ type: 'fruit', cropAr: 'كانتالوب', cropEn: 'Cantaloupe', statusAr: 'متاح', statusEn: 'Fresh', months: [3, 4, 5, 6, 7, 8, 9] },
+{ type: 'veg', cropAr: 'خرشوف', cropEn: 'Artichoke', statusAr: 'متاح', statusEn: 'Fresh', months: [11, 12, 1, 2, 3, 4] },
+            { type: 'veg', cropAr: 'فاصوليا خضراء وخس وفلفل', cropEn: 'Green Beans, Lettuce & Peppers', statusAr: 'طازج', statusEn: 'Fresh', months: [1,1,1,1,1,0,0,0,0,1,1,1] },
+        ];
+
+        let activeCategory = 'all';
+
+        // Render Products Grid
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            const searchVal = document.getElementById('cropSearchInput').value.trim().toLowerCase();
+            grid.innerHTML = '';
+
+            const filtered = productsData.filter(p => {
+                const matchesCat = activeCategory === 'all' || p.category === activeCategory;
+                const matchesSearch = !searchVal || 
+                    p.nameAr.toLowerCase().includes(searchVal) || 
+                    p.nameEn.toLowerCase().includes(searchVal) ||
+                    p.packAr.toLowerCase().includes(searchVal) ||
+                    p.packEn.toLowerCase().includes(searchVal);
+                return matchesCat && matchesSearch;
+            });
+
+            filtered.forEach(item => {
+                const name = currentLang === 'ar' ? item.nameAr : item.nameEn;
+                const pack = currentLang === 'ar' ? item.packAr : item.packEn;
+                const badge = currentLang === 'ar' ? item.badgeAr : item.badgeEn;
+                const btnText = translations[currentLang].orderBtn;
+                const waText = translations[currentLang].waCropBtn;
+                const badgeColor = item.category === 'frozen' ? 'bg-iceBlue' : 'bg-leaf';
+                const waMsg = encodeURIComponent(`مرحباً شركة بافاريا M.K، أود الاستفسار عن سعر ومواصفات: ${item.nameAr} (${item.nameEn})`);
+
+                const card = `
+                    <div class="bg-sand rounded-2xl overflow-hidden border border-gray-200/80 hover:shadow-xl transition flex flex-col justify-between group">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-gray-200">
+                                <img src="${item.img}" onerror="this.src='https://placehold.co/600x400/0F3D2E/FFFFFF?text=BAVARIA+M.K'" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                <span class="absolute top-3 right-3 rtl:right-3 ltr:left-3 ${badgeColor} text-white text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                                    ${badge}
+                                </span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-extrabold text-forest text-base sm:text-lg mb-2 leading-snug">${name}</h3>
+                                <p class="text-xs text-gray-600 leading-relaxed flex items-start gap-2">
+                                    <i class="fa-solid fa-box-open text-limeFresh mt-0.5"></i>
+                                    <span>${pack}</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-5 pb-5 flex gap-2">
+                            <a href="#rfq" onclick="presetCrop('${item.nameEn}')" class="flex-1 text-center py-2.5 rounded-xl bg-white border border-forest text-forest hover:bg-forest hover:text-white font-bold text-xs transition">
+                                ${btnText}
+                            </a>
+                            <a href="https://wa.me/201020852540?text=${waMsg}" target="_blank" class="px-3.5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-xs transition flex items-center justify-center gap-1" title="${waText}">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        function filterProducts(category) {
+            activeCategory = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove('bg-gray-100', 'text-gray-700');
+                    btn.classList.add('bg-forest', 'text-white');
+                } else {
+                    btn.classList.add('bg-gray-100', 'text-gray-700');
+                    btn.classList.remove('bg-forest', 'text-white');
+                }
+            });
+            renderProducts();
+        }
+
+        function searchProducts() {
+            renderProducts();
+        }
+
+        // Render Export Season Calendar
+        function renderCalendar() {
+            const filter = document.getElementById('calFilter').value;
+            const tbody = document.getElementById('calendarBody');
+            tbody.innerHTML = '';
+
+            const rows = filter === 'all' ? calendarData : calendarData.filter(r => r.type === filter);
+
+            rows.forEach(row => {
+                const cropName = currentLang === 'ar' ? row.cropAr : row.cropEn;
+                const statusText = currentLang === 'ar' ? row.statusAr : row.statusEn;
+
+                let cellsHtml = '';
+                row.months.forEach(m => {
+                    if (m === 1) {
+                        cellsHtml += `<td class="p-2 text-center"><span class="block w-full h-6 rounded-md bg-limeFresh shadow-inner" title="Fresh Season"></span></td>`;
+                    } else if (m === 2) {
+                        cellsHtml += `<td class="p-2 text-center"><span class="block w-full h-6 rounded-md bg-iceBlue shadow-inner" title="IQF Frozen"></span></td>`;
+                    } else {
+                        cellsHtml += `<td class="p-2 text-center"><span class="block w-full h-6 rounded-md bg-gray-100"></span></td>`;
+                    }
+                });
+
+                const badgeStyle = row.statusEn === 'Frozen' 
+                    ? 'bg-sky-100 text-sky-800' 
+                    : (row.statusEn === 'Both' ? 'bg-amber-100 text-amber-800' : 'bg-mint text-forest');
+
+                const tr = `
+                    <tr class="hover:bg-mint/20 transition">
+                        <td class="py-3.5 px-4 font-bold text-forest sticky right-0 rtl:right-0 ltr:left-0 bg-white z-10 border-e border-gray-100">${cropName}</td>
+                        <td class="py-3.5 px-3 text-center">
+                            <span class="text-xs font-extrabold px-2.5 py-1 rounded-full ${badgeStyle}">${statusText}</span>
+                        </td>
+                        ${cellsHtml}
+                    </tr>
+                `;
+                tbody.innerHTML += tr;
+            });
+        }
+
+        // Language Toggle (Arabic RTL <-> English LTR)
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            const htmlEl = document.documentElement;
+            htmlEl.lang = currentLang;
+            htmlEl.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+            document.getElementById('langLabel').textContent = currentLang === 'ar' ? 'English' : 'عربي';
+            document.getElementById('cropSearchInput').placeholder = currentLang === 'ar' 
+                ? 'ابحث عن محصول (مثال: برتقال، فراولة، بطاطس، بامية...)' 
+                : 'Search crop (e.g., Oranges, Strawberries, Potatoes, Okra...)';
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.textContent = translations[currentLang][key];
+                }
+            });
+
+            renderProducts();
+            renderCalendar();
+        }
+
+        // Pre-fill RFQ Form Helpers
+        function presetMarket(marketKey) {
+            const select = document.getElementById('inpMarket');
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value.toLowerCase().includes(marketKey.toLowerCase())) {
+                    select.selectedIndex = i;
+                    return;
+                }
+            }
+        }
+
+        function presetCrop(cropName) {
+            const select = document.getElementById('inpCrop');
+            const firstWord = cropName.split(' ')[0].toLowerCase();
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value.toLowerCase().includes(firstWord)) {
+                    select.selectedIndex = i;
+                    return;
+                }
+            }
+            select.value = 'Multiple / Custom Crops';
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        // Send RFQ directly via WhatsApp
+        function sendRfqViaWhatsApp() {
+            const company = document.getElementById('inpCompany').value || 'عميل جديد';
+            const contact = document.getElementById('inpContact').value || '-';
+            const market = document.getElementById('inpMarket').value;
+            const crop = document.getElementById('inpCrop').value;
+            const qty = document.getElementById('inpQty').value || 'غير محدد';
+            const dest = document.getElementById('inpDest').value || 'غير محدد';
+            const notes = document.getElementById('inpNotes').value || '-';
+
+            const message = `*طلب عرض أسعار جديد - BAVARIA M.K*\n` +
+                `• *الشركة / العميل:* ${company}\n` +
+                `• *رقم التواصل:* ${contact}\n` +
+                `• *السوق المستهدف:* ${market}\n` +
+                `• *المحصول:* ${crop}\n` +
+                `• *الكمية:* ${qty}\n` +
+                `• *الوجهة / الميناء:* ${dest}\n` +
+                `• *ملاحظات:* ${notes}`;
+
+            const waUrl = `https://wa.me/201020852540?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+            showRfqConfirmation(company, crop, qty, dest);
+        }
+
+        // Send RFQ via Email (mailto:mostafaabdaljwad3@gmail.com)
+        function handleRfqEmail(e) {
+            e.preventDefault();
+            const company = document.getElementById('inpCompany').value;
+            const contact = document.getElementById('inpContact').value;
+            const market = document.getElementById('inpMarket').value;
+            const crop = document.getElementById('inpCrop').value;
+            const qty = document.getElementById('inpQty').value;
+            const dest = document.getElementById('inpDest').value;
+            const notes = document.getElementById('inpNotes').value || '-';
+
+            const subject = `RFQ - Bavaria M.K | ${crop} - ${company}`;
+            const body = `New Quote Request for BAVARIA M.K:\n\n` +
+                `Company / Buyer: ${company}\n` +
+                `Phone / WhatsApp: ${contact}\n` +
+                `Target Market: ${market}\n` +
+                `Crop: ${crop}\n` +
+                `Estimated Quantity: ${qty}\n` +
+                `Destination Port / City: ${dest}\n` +
+                `Packaging / Notes: ${notes}`;
+
+            window.location.href = `mailto:mostafaabdaljwad3@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            showRfqConfirmation(company, crop, qty, dest);
+        }
+
+        function showRfqConfirmation(company, crop, qty, dest) {
+            const summaryEl = document.getElementById('rfqSummaryText');
+            if (currentLang === 'ar') {
+                summaryEl.textContent = `شكراً لك (${company}). تم تجهيز طلب تسعير لمنتج (${crop}) بكمية (${qty}) إلى (${dest}) للتواصل المباشر مع إدارة التصدير في بافاريا M.K.`;
+            } else {
+                summaryEl.textContent = `Thank you, ${company}. Your quote request for ${crop} (${qty}) to ${dest} has been prepared for Bavaria M.K Export Sales.`;
+            }
+            document.getElementById('rfqSuccessBox').classList.remove('hidden');
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            renderCalendar();
+        });
+    </script>
+
+    <div class="text-center my-6">
+  <a href="https://wa.me/201020852540?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%8A%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%81%D8%A7%D8%B1%D9%8A%D8%A7!%20%D9%8A%D8%B3%D8%B9%D8%AF%D9%86%D8%A7%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D9%83%D9%85%20%D9%88%D8%B7%D9%84%D8%A8%D9%83%D9%85%D8%8C%20%D9%85%D9%86%20%D9%81%D8%B6%D9%84%D9%83%D9%85%20%D8%A7%D9%83%D8%AA%D8%A8%D9%88%D8%A7%20%D8%A7%D9%84%D8%B5%D9%86%D9%81%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%20%D9%88%D9%87%D9%86%D8%B1%D8%AF%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%81%D9%88%D8%B1%D8%A7%D9%8B%20%D9%84%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%AF%D8%B1." target="_blank" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full shadow-lg transition">
+    اطلب الآن عبر واتساب
+  </a>
+</div>
+</body>
+</html>
